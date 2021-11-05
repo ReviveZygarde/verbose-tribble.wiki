@@ -18,5 +18,7 @@ Rogue - https://www.quaddicted.com/files/wads/rogue.zip
 
 Praevus - https://www.quaddicted.com/files/wads/praevus.zip
 
+Cyber - https://www.quaddicted.com/files/wads/cyber.zip
+
 
 
