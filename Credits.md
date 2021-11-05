@@ -20,5 +20,7 @@ Praevus - https://www.quaddicted.com/files/wads/praevus.zip
 
 Cyber - https://www.quaddicted.com/files/wads/cyber.zip
 
+tech - https://www.quaddicted.com/files/wads/tech.zip
+
 
 
