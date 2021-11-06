@@ -1,7 +1,7 @@
 ## Bubble Diagram
 A bubble diagram has been created to demonstrate the flow of the single player map. 
 
-![](https://i.imgur.com/o1vSUSu.png)
+![](https://i.imgur.com/Z1cizbv.png)
 
 ***
 
