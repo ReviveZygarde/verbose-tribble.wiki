@@ -1,5 +1,7 @@
 Here is the list of credits for WAD files I have used to create mine, courtesy of https://www.quaddicted.com/files/wads/ :
 
+_Do note the credits may be updated at any time._
+
 kdmtex - https://www.quaddicted.com/files/wads/kdmtex.zip
 
 axl3 - https://www.quaddicted.com/files/wads/axl3.zip
