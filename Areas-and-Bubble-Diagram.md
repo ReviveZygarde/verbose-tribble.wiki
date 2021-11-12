@@ -71,7 +71,7 @@ Here is where one of the mages of Egypt used to study magic. The artwork on the 
 ***
 
 
-### Area 6: Combat Area Hallway 1 (tentative)
+### Area 6: Frantic Ramps
 
 #### Narrative
 
