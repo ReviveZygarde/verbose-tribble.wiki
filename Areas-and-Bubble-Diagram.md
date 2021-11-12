@@ -95,11 +95,11 @@ Another focal point that’s related to the story. There may be 2-3 _Heavy_ enem
 ***
 
 
-### Area 8: Combat Area Hallway 2 (tentative)
+### Area 8: Dilapidated Catacombs
 
 #### Narrative
 
-This is the hallway that leads to the back exit of the temple. This lets the player explore through
+This is the hallway that leads to the back exit of the temple. This lets the player explore through 
 
 #### Gameplay
 
