@@ -40,3 +40,18 @@ This room was bugging me the most since it's the only room in the map that conta
 ![](https://i.imgur.com/XmOHPhs.png)
 
 #### Walkthrough
+
+1. The player will have an option to either proceed forward or go through a door on their right. There will be swarmers if you go forward, and 1 ranged enemy waiting for you if you go right. Defeat the enemies and proceed forward (the 2 routes will merge into one again)
+
+2. Collect the ammo and health recoevery items if needed and proceed. You will be prepared to fight another set of enemies. (I might add another weapon here in case)
+
+3. You will fight a melee enemy first, while the ranged will shoot projectiles at you. Make use of the debris to maneuver around the melee enemy while avoiding the projectiles being shot from the back. Prioritize the melee enemy first, and then the ranged one.
+
+4. You will enter a small room. This will consist of 1 melee and 1 Heavy. Like step 3, prioritize the melee enemy first and then defeat the enemy using your weapons, and pickup the health and ammo in the back and take cover if you are overwhelmed.
+
+5. After defeating the heavy, pickup the rec. items, and proceed through the hallway. You will fight 3 swarmers.
+
+6. Proceed and you will encounter a Melee enemy. You can make use of the elevation here so you can give yourself an advantage.
+
+7. As you go up the stairs, prepare to fight one last ranged enemy. After defeating it, proceed to Area 7, the _Throne Room._
+
