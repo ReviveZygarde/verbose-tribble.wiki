@@ -1,6 +1,6 @@
 ## Topdown and Gameplay Walkthrough
 
-### Room 5-P (_Mage’s Puzzle_)
+### Area 5-P (_Mage’s Puzzle_)
 
 This room was bugging me the most since it's the only room in the map that contains a puzzle for the player to solve. Do note that the switches can be pressed _in any order,_ but for efficiency I have a walkthrough on what order you should press the switches while also shooting all the enemies. The diagram looks very messy, but don’t worry, I will explain the walkthrough step-by-step in detail!
 
@@ -33,3 +33,10 @@ This room was bugging me the most since it's the only room in the map that conta
 
 ***
 
+### Area 6: (_Frantic Ramps_)
+
+#### Topdown Map
+
+![](https://i.imgur.com/XmOHPhs.png)
+
+#### Walkthrough
