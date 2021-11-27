@@ -11,7 +11,7 @@ This was a fun test map I made, that provides easy accessibility to testing phys
 Here are the following measurements (in _Quake_ Units) that are required to keep the final map consistent and not varying too much in size in different areas:
 
 * Narrowest path in the level - 48 units
-* Standard path width - 96 units
+* Standard path width - 96 units **UPDATED: 112 Units**
 * Standard door width - 64 units
 * Full body cover (Height x Width) - 64 x 80 units
 * Jump height - 32 units
