@@ -25,5 +25,7 @@ _Do note the credits may be updated at any time._
 
 * tech - https://www.quaddicted.com/files/wads/tech.zip
 
+* id1 - originally came with the game
+
 
 
