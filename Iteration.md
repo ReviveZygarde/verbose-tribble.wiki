@@ -9,7 +9,7 @@ I have received feedback regarding the difficulty and item placement, so I did t
 Other additions have been made, such as:
 
 * Full texturing
-* Added another trigger-based enemy encounters (ambush with swarmers)
+* Added another trigger-based enemy encounter (ambush with swarmers)
 * Implemented lighting
 * Used the lighting to guide the player in certain rooms accordingly, since I saw playtesters become stumped in the same areas throughout each playthrough.
 
