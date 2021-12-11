@@ -3,6 +3,11 @@
 
 ##Screenshots
 
-![](https://i.imgur.com/qGsnBOs.png)
+**Before**
 
 ![](https://i.imgur.com/x1nM16C.png)
+
+**After**
+
+![](https://i.imgur.com/qGsnBOs.png)
+
