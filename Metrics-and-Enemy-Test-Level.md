@@ -29,6 +29,8 @@ Here are the following measurements (in _Quake_ Units) that are required to keep
 
 ### Other Metrics and Geometry
 
+**This is an idea that was scrapped due to re-iterations.**
+
 The first combat hallway in the map will have objects that will provide cover to the player, while visually directing them on where to go. This is helpful if the player wants to protect themselves from projectiles or grenades being shot at them. The player will have 2 ways of shooting **Ranged** enemies:
 
 * Using the cut-off section of the cover to shoot the enemies within the players sight
