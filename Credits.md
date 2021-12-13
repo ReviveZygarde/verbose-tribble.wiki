@@ -1,4 +1,4 @@
-Here is the list of credits for WAD files (courtesy of https://www.quaddicted.com/files/wads/) and other resources I have used to create my project:
+Below is the list of credits for WAD files (courtesy of https://www.quaddicted.com/files/wads/) and other resources I have used to create my project:
 
 _Do note the credits may be updated at any time._
 
