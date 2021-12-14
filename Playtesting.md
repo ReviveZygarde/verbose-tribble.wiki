@@ -6,7 +6,9 @@ I conducted another playtest with 4 participants who gave feedback based on my p
 
 ### Playtest 1 on 2021/12/7
 
-![](https://i.imgur.com/3ROCEhh.png)
+![](https://i.imgur.com/kXVdXER.png)
+
+![](https://i.imgur.com/8gdxok3.png)
 
 The feedback was generally positive.
 
