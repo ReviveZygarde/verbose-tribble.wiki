@@ -21,7 +21,7 @@ The following responses were for the production value:
 
 Difficulty:
 
-* The map was considered fun to play, was not too easy or too heard
+* The map was considered fun to play, was not too easy or too hard
 * The areas were creative
 * One favorite highlight from one of the playtesters were the spikeshooter portions of the map.
 
