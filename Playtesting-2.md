@@ -2,7 +2,13 @@
 
 ***
 
-Playtesting 2 was conducted on 2021/12/14. This was the playtesting of my final, fully-textured and lighted map. The feedback was primarily positive, and based on the data, ratings were high for questions that asked for features on a 1-10 scale (everybody ranked those questions as all 10, or ratings of 9 and 10), so I will make a list that explains the positive and critical feedback.
+Playtesting 2 was conducted on 2021/12/14. This was the playtesting of my final, fully-textured and lighted map. The feedback was primarily positive, and based on the data, ratings were high for questions that asked for features on a 1-10 scale, so I will make a list that explains the positive and critical feedback.
+
+![](https://i.imgur.com/5U624fy.png)
+
+![](https://i.imgur.com/OFIoAy6.png)
+
+![](https://i.imgur.com/q4DOBKN.png)
 
 **Positive Feedback**
 * The puzzles surprise the player and keep them from getting bored with fighting. Some of the challenging parts are possible within a few tries and wouldn't lead someone to quit
